@@ -34,9 +34,14 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 | Staat toe dat gebruikers content in invoervelden plakken     | Voorkomen dat invoer kan worden geplakt is een slechte gewoonte voor de gebruikerservaring en verzwakt de beveiliging door wachtwoordmanagers te blokkeren.     |
 | Vermijdt verzoeken om de geolocatierechten bij laden van pagina    | Gebruikers wantrouwen of raken in de war van sites die vragen om hun locatie zonder context. Overweeg het verzoek in plaats daarvan te koppelen aan gebruikershandelingen. |
 | Vermijdt verzoeken om de meldingsrechten bij laden van pagina  | Gebruikers wantrouwen of raken in de war van sites die vragen om meldingen zonder context te versturen. Overweeg het verzoek in plaats daarvan te koppelen aan gebruikersgebaren. | 
-| DELETE  | /unlike/:id  |
-| DELETE  | /unlike/:id  |
-| DELETE  | /unlike/:id  |
+| Geeft afbeeldingen weer met een juiste beeldverhouding  | De weergaveafmetingen van afbeeldingen moeten overeenkomen met de natuurlijke beeldverhouding.  |
+| Levert afbeeldingen met de juiste resolutie  | De natuurlijke afmetingen van de afbeelding moeten in verhouding zijn tot het weergaveformaat en de pixelratio om de helderheid van de afbeelding te maximaliseren.  |
+
 
 ### Desktop
 ### Resultaat
+<img width="750" alt="Image" src="https://github.com/user-attachments/assets/916f5182-0a98-47e1-82f1-7f716d4e4124"/>
+
+## Verschillen tussen mobile en desktop Lighthouse test
+
+
