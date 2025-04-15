@@ -23,7 +23,7 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 | Beperk niet-gebruikte css|  Je laadt CSS die niet wordt gebruikt op de huidige pagina, wat zorgt voor langere laadtijden en onnodige bytes.  | 
 
 
-### Goede uitkomste 
+### Goede uitkomsten ✅
 ### Onderstaande tabel laat de passed audits zien.
 
 | Passed audits | Betekenis| 
