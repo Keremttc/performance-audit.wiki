@@ -13,14 +13,14 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 ### De onderstaande tabel geeft de belangrijkste prestatie-uitdagingen weer.
 
 
-| Problemen | Betekenis | Oplossing |
-|---------|---------|---------|
-| Verwijder bronnen die de weergave blokkeren Potentiële besparing van 900 ms | Sommige CSS- of JS-bestanden vertragen het tonen van je pagina. |  laad alleen wat echt nodig is meteen (bijv. inline CSS), en stel de rest uit (async/defer voor JS)
-| Primaire threadbewerkingen minimaliseren | Je JavaScript-code houdt de browser te lang bezig, waardoor de pagina traag reageert.  | splits grote JS-taken op in kleinere stukjes, gebruik async/await, en vermijd zware loops of rekenwerk in de main thread.   |
-| De impact van code van derden beperken   | Externe scripts (zoals van Google Fonts, YouTube, of advertentienetwerken) kunnen je site vertragen of de performance negatief beïnvloeden.    | Laad ze alleen als het echt nodig is   |
-| LCP-element (grootste weergave met content) |  Het moment waarop het grootste zichtbare element (zoals een grote afbeelding of tekstblok) op je scherm volledig geladen is.  | Afbeeldingen te optimaliseren (bijv. WebP gebruiken), Lazy loading toepassen op niet-kritieke content, CSS en fonts snel inladen en Server response time te verkorten |
-| Vermijd een overmatig grote DOM  | Langzame laadtijd, trage interacties, hogere geheugengebruik | Vermijd diepe nesting (te veel <div> in <div>), Hergebruik componenten slim, Verwijder onnodige elementen en gebruik CSS efficiënt om opmaak te regelen, niet extra HTML |
-| Beperk niet-gebruikte css|  Je laadt CSS die niet wordt gebruikt op de huidige pagina, wat zorgt voor langere laadtijden en onnodige bytes.  | erwijder ongebruikte CSS-regels (handmatig of met tools zoals PurgeCSS of in frameworks als Tailwind)  |
+| Problemen | Betekenis | 
+|---------|---------|
+| Verwijder bronnen die de weergave blokkeren Potentiële besparing van 900 ms | Sommige CSS- of JS-bestanden vertragen het tonen van je pagina. |  
+| Primaire threadbewerkingen minimaliseren | Je JavaScript-code houdt de browser te lang bezig, waardoor de pagina traag reageert.  | 
+| De impact van code van derden beperken   | Externe scripts (zoals van Google Fonts, YouTube, of advertentienetwerken) kunnen je site vertragen of de performance negatief beïnvloeden.    |
+| LCP-element (grootste weergave met content) |  Het moment waarop het grootste zichtbare element (zoals een grote afbeelding of tekstblok) op je scherm volledig geladen is.  | 
+| Vermijd een overmatig grote DOM  | Langzame laadtijd, trage interacties, hogere geheugengebruik | 
+| Beperk niet-gebruikte css|  Je laadt CSS die niet wordt gebruikt op de huidige pagina, wat zorgt voor langere laadtijden en onnodige bytes.  | 
 
 
 ### Goede uitkomste 
@@ -36,12 +36,39 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 | Vermijdt verzoeken om de meldingsrechten bij laden van pagina  | Gebruikers wantrouwen of raken in de war van sites die vragen om meldingen zonder context te versturen. Overweeg het verzoek in plaats daarvan te koppelen aan gebruikersgebaren. | 
 | Geeft afbeeldingen weer met een juiste beeldverhouding  | De weergaveafmetingen van afbeeldingen moeten overeenkomen met de natuurlijke beeldverhouding.  |
 | Levert afbeeldingen met de juiste resolutie  | De natuurlijke afmetingen van de afbeelding moeten in verhouding zijn tot het weergaveformaat en de pixelratio om de helderheid van de afbeelding te maximaliseren.  |
-
+| Bevat een <meta name="viewport">-tag met width of initial-scale  | Met een <meta name="viewport"> wordt je app niet alleen geoptimaliseerd voor formaten van mobiele schermen, maar wordt ook [een vertraging van 300 milliseconden voor gebruikersinvoer](https://developer.chrome.com/blog/300ms-tap-delay-gone-away/?utm_source=lighthouse&utm_medium=lr) voorkomen.  |
+| Document gebruikt leesbare lettergrootten 100% leesbare tekst  | Lettergrootten kleiner dan 12 pixels zijn te klein om leesbaar te zijn en leiden ertoe dat mobiele bezoekers met hun vingers moeten zoomen voordat ze de tekst kunnen lezen.   |
 
 ### Desktop
 ### Resultaat
 <img width="750" alt="Image" src="https://github.com/user-attachments/assets/916f5182-0a98-47e1-82f1-7f716d4e4124"/>
 
-## Verschillen tussen mobile en desktop Lighthouse test
+## Verschillen tussen mobile en desktop Lighthouse test/Waarom desktop beter scoort:
+
+
+* Desktop First Contentful Paint is sneller dan op mobile. Binnen een halve seconde is al iets zichtbaar.
+* Veel render-blocking resources - op mobiel gebeurt dit meer dan op desktop
+* Snelheid op desktop is beter
+* Veel grote afbeeldingen die langer laden op desktop
+
+### Mobile
+
+<img width="750" alt="Image" src="https://github.com/user-attachments/assets/ab467053-869a-4e3f-8b2a-ed8b64563375"/>
+
+### Desktop
+
+<img width="750" alt="Image" src="https://github.com/user-attachments/assets/a6e7818d-e881-41b0-8858-251317edf1f8"/>
+
+## Verschillen tussen PageSpeed Insights en Lighthouse test
+
+### Mobile
+
+* Score op Lighthouse: 81
+
+### Desktop
+
+* Score op Lighthouse: 100
+
+
 
 
