@@ -43,7 +43,7 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 ### Resultaat
 <img width="750" alt="Image" src="https://github.com/user-attachments/assets/916f5182-0a98-47e1-82f1-7f716d4e4124"/>
 
-## Verschillen tussen mobile en desktop Lighthouse test/Waarom desktop beter scoort:
+## Verschillen tussen mobile en desktop Lighthouse test/Waarom mobile beter scoort:
 
 
 * Desktop First Contentful Paint is sneller dan op mobile. Binnen een halve seconde is al iets zichtbaar.
@@ -57,17 +57,17 @@ Voor deze leertaak test ik de website van het bedrijf waar mijn vader werkt, nam
 
 ### Desktop
 
-<img width="750" alt="Image" src="https://github.com/user-attachments/assets/a6e7818d-e881-41b0-8858-251317edf1f8"/>
+<img width="750" alt="Image" src="https://github.com/user-attachments/assets/eea1a29a-792e-45e8-94c3-e923c43848db"/>
 
 ## Verschillen tussen PageSpeed Insights en Lighthouse test
 
 ### Mobile
 
-* Score op Lighthouse: 81
+* Score op Lighthouse: 85
 
 ### Desktop
 
-* Score op Lighthouse: 100
+* Score op Lighthouse: 99
 
 
 
